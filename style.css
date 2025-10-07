@@ -1,0 +1,41 @@
+.form-box {
+  background: white;
+  padding: 2rem;
+  margin: 2rem auto;
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+.form-box h2 {
+  text-align: center;
+}
+
+.form-box label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.form-box input {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-box button {
+  margin-top: 15px;
+  width: 100%;
+  padding: 10px;
+  background: teal;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.form-box button:hover {
+  background: darkcyan;
+}
